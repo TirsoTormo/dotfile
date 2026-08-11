@@ -1,6 +1,10 @@
 MIT License
 
+<<<<<<< HEAD
 Copyright (c) 2026 Tirso Tromo
+=======
+Copyright (c) 2026 Tirso Tormo
+>>>>>>> c5cd3f8 (docs: revamp README structure and add MIT license)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
