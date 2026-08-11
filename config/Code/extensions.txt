@@ -1,0 +1,3 @@
+file-icons.file-icons
+mayowapitan.true-dark-github-theme
+usernamehw.errorlens
