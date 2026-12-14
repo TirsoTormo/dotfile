@@ -1,15 +1,3 @@
-// hi. This file is for making changes to your fastfetch structure, 
-// adding fields, and modifying any aspect of fastfetch you want.
-
-//Hola. Este archivo es para hacer cambios en la estructura de tu fastefetch,
-//agregar campos y modificar cualquier aspecto que quieres del fastfetch. 
-
-//While the file "config_run.jsonc" is just a copy of "config.jsonc" which in turn applies the colors to the 4 groups of modules "C1, C2, C3 and C4" and is the 
-//file that is executed when calling with the alias "fastzk" which is in ~/.bashrc or ~/zshrc
-
-//Mientras que el archivo " config_run.jsonc " es solo una copia de "config.jsonc" que a la vez aplica los colores a los 4 grupos de modulos "C1, C2, C3 y C4" y 
-//es el archivo que se ejecuta al llamar con el alias "fastzk" que está en ~/.bashrc o ~/zshrc
-
 {
     "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
     "logo": {
@@ -31,26 +19,26 @@
     "modules": [
         {
             "type": "custom",
-            "format": "┌{$1}{$1}┐",
+            "format": "┌{$1}{$1}┐",
             "outputColor": "90"
         },
         {
             "type": "title",
-            "key": "\u001b[37m",
+            "key": "\u001b[37m",
             "format": "                   {1}@{2}"
         },
         {
             "type": "custom",
-            "format": "└{$1}{$1}┘",
+            "format": "└{$1}{$1}┘",
             "outputColor": "90"
         },
         {
             "type": "custom",
-            "format": " {#90}  {#31}  {#32}  {#33}  {#34}  {#35}  {#36}  {#37}  {#38}  {#39}       {#38}  {#37}  {#36}  {#35}  {#34}  {#33}  {#32}  {#31}  {#90} "
+            "format": " {#90}  {#31}  {#32}  {#33}  {#34}  {#35}  {#36}  {#37}  {#38}  {#39}       {#38}  {#37}  {#36}  {#35}  {#34}  {#33}  {#32}  {#31}  {#90} "
         },
         {
             "type": "custom",
-            "format": "┌{$1}{$1}┐",
+            "format": "┌{$1}{$1}┐",
             "outputColor": "90"
         },
         {
@@ -60,22 +48,22 @@
         },
         {
             "type": "kernel",
-            "key": "│ ├",
+            "key": "│ ├",
             "keyColor": "blue"
         },
         {
             "type": "packages",
-            "key": "│ ├",
+            "key": "│ ├",
             "keyColor": "blue"
         },
         {
             "type": "shell",
-            "key": "│ └",
+            "key": "│ └",
             "keyColor": "blue"
         },
         {
             "type": "wm",
-            "key": " DE/WM",
+            "key": " DE/WM",
             "keyColor": "green"
         },
         {
@@ -90,7 +78,7 @@
         },
         {
             "type": "terminal",
-            "key": "│ ├",
+            "key": "│ ├",
             "keyColor": "green"
         },
         {
@@ -110,7 +98,7 @@
         },
         {
             "type": "disk",
-            "key": "│ ├",
+            "key": "│ ├",
             "keyColor": "yellow"
         },
         {
@@ -130,7 +118,7 @@
         },
         {
             "type": "sound",
-            "key": " SND",
+            "key": " SND",
             "keyColor": "magenta",
             "format": "PipeWire"
         },
@@ -146,7 +134,7 @@
         },
         {
             "type": "custom",
-            "format": "└{$1}{$1}┘",
+            "format": "└{$1}{$1}┘",
             "outputColor": "90"
         },
         "break"
